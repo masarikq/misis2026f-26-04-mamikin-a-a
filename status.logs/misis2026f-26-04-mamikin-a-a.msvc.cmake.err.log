@@ -1,19 +1,12 @@
-CMake Error at D:/programs/vcpkg/scripts/buildsystems/vcpkg.cmake:904 (_find_package):
-  By not providing "Finddoctest.cmake" in CMAKE_MODULE_PATH this project has
-  asked CMake to find a package configuration file provided by "doctest", but
-  CMake did not find one.
+CMake Error at prj.check/prj.check/doctest_complex/CMakeLists.txt:2 (target_link_libraries):
+  Target "complex" of type EXECUTABLE may not be linked into another target.
+  One may link only to INTERFACE, OBJECT, STATIC or SHARED libraries, or to
+  executables with the ENABLE_EXPORTS property set.
 
-  Could not find a package configuration file provided by "doctest" with any
-  of the following names:
 
-    doctestConfig.cmake
-    doctest-config.cmake
-
-  Add the installation prefix of "doctest" to CMAKE_PREFIX_PATH or set
-  "doctest_DIR" to a directory containing one of the above files.  If
-  "doctest" provides a separate development package or SDK, be sure it has
-  been installed.
-Call Stack (most recent call first):
-  CMakeLists.txt:30 (find_package)
+CMake Error at prj.check/prj.check/doctest_complex/CMakeLists.txt:7 (target_link_libraries):
+  Target "complex" of type EXECUTABLE may not be linked into another target.
+  One may link only to INTERFACE, OBJECT, STATIC or SHARED libraries, or to
+  executables with the ENABLE_EXPORTS property set.
 
 
